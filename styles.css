@@ -760,12 +760,6 @@ h1 em, h2 em {
   font-size: 10px;
   font-weight: 800;
 }
-.oracle-mark {
-  color: #fff;
-  background: #c74634;
-  font-family: Georgia, serif;
-  font-size: 22px;
-}
 .certification-date, .certification-issuer {
   color: var(--muted-soft);
   font-size: 11px;
