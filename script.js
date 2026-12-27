@@ -25,7 +25,7 @@ themeToggle.addEventListener("click", () => {
 });
 
 const revealTargets = document.querySelectorAll(
-  ".hero-copy, .hero-art, .section-heading, .smartops-shot, .tools-heading, .tool-card, .languages-heading, .language-card, .about-content, .certifications-heading, .certification-card, .contact-section"
+  ".hero-copy, .section-heading, .smartops-shot, .tools-heading, .tool-card, .languages-heading, .language-card, .about-content, .certifications-heading, .certification-card, .contact-section"
 );
 
 revealTargets.forEach((element) => element.classList.add("reveal"));
